@@ -169,7 +169,7 @@ function PrepareTariff() {
  
 </div>
  
-It is easy to write another similar code snippet to report the sales data including a device serial number by using {{getAnnotatedAssetId()}} method. 
+A similar example uses {{getAnnotatedAssetId()}} to include the annotated asset ID in the sales report.
  
 NOTE: The website should assume that the data could be tampered with, stolen or reused on another managed device. Alternative security measures should be put in place by the website itself.
  
@@ -177,7 +177,7 @@ NOTE: The website should assume that the data could be tampered with, stolen or 
  
 <xmp class="lang-js">
 function ReportSalesData() {
-  navigator.managed.getAnnotatedAssetId.then(reportCallback);
+  navigator.managed.getAnnotatedAssetId().then(reportCallback);
 }
 </xmp>
  
