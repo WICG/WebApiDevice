@@ -42,7 +42,7 @@ The Device Attributes API is a [=powerful feature=] identified by the [=powerful
 
 Most operating systems have a mechanism for the deployment of policies which can be used to configure many aspects of a device's operating system or applications such as the web browser. This specification requires that permission to access these device attributes is configured through such a system. These policies are controlled by [=device administrators=]. They may not necessarily have the device user's best interests.
 
-Taking Chrome browser as an example, the status of managed web application is given to the origins which correspond to web applications selected by [=device administrators=] in the <a href="https://support.google.com/a/topic/2413312">Google Admin Console</a> and are automatically installed on the enterprise managed devices. For a managed web applications, permission to access these device attributes can be revoked if the [=device administrator=] doesn’t want to provide a specific application access.
+Taking Chrome browser as an example, the status of managed web application is given to the origins which correspond to web applications selected by [=device administrators=] in the <a href="https://support.google.com/a/topic/2413312">Google Admin Console</a> and are automatically installed on the enterprise managed devices. For a managed web application, permission to access these device attributes can be revoked if the [=device administrator=] doesn’t want to provide a specific application access.
 
 ## Permissions policy ## {#permissions-policy}
 
@@ -201,7 +201,7 @@ In accordance with modern security practices, the permission of using these meth
 }
 </pre>
  
-This API provides access to device attributes which will be the same for all origins. (See [[MANAGED-CONFIG]] for per-origin configuration of managed sites.) This could easily be used for tracking purposes if exposed arbitrarily. In a managed environment however, where an [=device administrator=] is configuring a fleet of machines for particular employees or tasks, it is desirable for these machines to be able to identify themselves to the sites they are expected to be accessing.
+This API provides access to device attributes which will be the same for all origins. (See [[MANAGED-CONFIG]] for per-origin configuration of managed sites.) This could easily be used for tracking purposes if exposed arbitrarily. In a managed environment however, where a [=device administrator=] is configuring a fleet of machines for particular employees or tasks, it is desirable for these machines to be able to identify themselves to the sites they are expected to be accessing.
  
 It is a non-goal for this interface to be used on unmanaged devices. End users are never asked to provide this information to a site. The decision of which origins are granted permission to access these device attributes is made by an authorized administrator of the organization to which they belong.
 
